@@ -1,0 +1,527 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+body {
+    background-color: #FFE9CF;
+    height: 100vh;
+}
+
+html, body {
+    overflow-x: hidden; /* Impede o scroll horizontal */
+    overflow-y: auto;
+    scroll-behavior: smooth; 
+}
+
+section {
+    padding: 28px 8%;
+}
+
+
+/* Estilização do slider */
+#hero {
+    position: relative;
+    top: 86px;
+    height: 86vh; 
+    overflow: hidden;
+}
+
+.slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: -1; 
+    overflow: hidden;
+}
+
+.slides {
+    display: flex;
+    width: 100%; 
+    height: 100vh;
+    transition: transform 1s ease-in-out;
+}
+
+.slide1 {
+    width: 100%;
+    height: 100%;
+    flex-shrink: 0;
+    object-fit: cover; 
+}
+
+
+.hero-principal {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1; /* Garante que o texto fique acima do slider */
+}
+
+.hero-title {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    max-width: 725px;
+    color: #FFF;
+}
+
+header {
+    width: 100%;
+    padding: 5px 8%;  
+    background-color:  #ff914d;  
+    position: fixed;
+    z-index: 1000;
+    box-shadow: 0 3px 4px #8f522c; 
+}
+
+#navbar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#nav_list {
+    display: flex;
+    list-style: none;
+    gap: 48px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.nav-logo {
+    width: 250px;
+}
+
+.nav-item a {
+    text-decoration: none;
+    color: #FFF;
+    font-weight: 600;
+    position: relative;
+}
+
+.nav-item a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background-color: #FFE9CF;
+    transition: width 0.3s ease-in-out;
+}
+
+.nav-item:hover a {
+    color: #1d1d1dad;
+}
+
+.nav-item:hover a::after {
+    width: 100%;
+}
+
+#mobile_btn {
+    display: none;
+}
+
+#mobile_menu {
+    display: none;
+}
+
+#political-marketing {
+    background: #FF914D;
+    box-shadow: 0px 0px 150px 0px #FF7520;
+    width: 100%;
+    height: 339px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 250px;
+}
+
+.political-title {
+    display: flex;
+    flex-direction: column;
+    padding: 0 10%;
+}
+
+.political-title h2 {
+    width: 387.28px;
+    color: #21201E;
+    font-size: 36px;
+}
+
+.political-title p {
+    width: 400.25px;
+    color: #21201E;
+    font-size: 18px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.btn-political {
+    display: flex;
+    width: 387px;
+    height: 47.59px;
+    padding: 13px 25px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    border: 1px solid #21201E;
+    background: #21201E;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-political a {
+    color: #FFF;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.btn-political:hover {
+    transform: scale(1.1); 
+}
+
+#whats {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 9999;
+}
+
+.whats {
+    width: 60px;
+ }
+
+ .termos-de-uso {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    margin-top: 150px;
+    margin-bottom: 150px;
+}
+
+.termos-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.termos-header h1 {
+    font-size: 2.5em;
+    color: #FF914D;
+    margin-bottom: 10px;
+}
+
+.termos-header p {
+    font-size: 1.1em;
+    color: #7f8c8d;
+}
+
+.termos-secao {
+    margin-bottom: 20px;
+}
+
+.termos-secao h2 {
+    font-size: 1.8em;
+    color: #ff914d;
+    margin-bottom: 10px;
+}
+
+.termos-secao p {
+    font-size: 1.1em;
+    color: #34495e;
+    text-align: justify;
+}
+
+.termos-secao p strong {
+    font-weight: bold;
+}
+
+/* Estilizando o link de contato */
+.termos-secao a {
+    color:  #42c639;
+    text-decoration: none;
+}
+
+.termos-secao a:hover {
+    text-decoration: underline;
+}
+
+.footer-container {
+    width: 100%;
+    height: 465px;
+    background: #FFDAB0;
+    box-shadow: 0px 0px 150px 0px #f9bd78;
+}
+
+.footer-menu-principal  {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 150px 4%;
+    gap: 50px;
+}
+
+.footer-logo p {
+    margin-left: 45px;
+    width: 615px;
+}
+
+.footer-menu-container {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+.footer-menu-container a, .footer-menu-container li{
+    text-decoration: none;
+    list-style: none;
+}
+
+.footer-menu-container a {
+    color: #21201E;
+    font-size: 16px;
+    
+}
+
+.footer-menu-container a:hover {
+    color: #FF914D;
+}
+
+.copyright {
+    border-top: 1px solid rgba(33, 32, 30, 0.14);
+    background: #21201E;
+    width: 100%;
+    height: 66px;
+    gap: 59px;
+}
+ 
+.copyright p {
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+@media (max-width: 1280px) {
+    .footer-logo p {
+        width: 450px;
+    }
+
+}
+
+@media (max-width: 1024px) {
+
+    #nav_list {
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .img-political {
+        display: none;
+    }
+    
+    .political-title {
+            display: flex; 
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            margin-left: auto;
+            margin-right: auto;
+    }
+    
+    .footer-logo p {
+        width: 400px;
+    }
+
+}
+
+@media screen and (max-width: 853px) {
+   #nav_list {
+        display: none;
+    }
+    
+    #mobile_btn {
+        display: block;
+        border: none;
+        background-color: transparent;
+        font-size: 1.5rem;
+        cursor: pointer;
+        color: #fff;
+    }
+
+    #mobile_menu.active {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #mobile_nav_list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin: 12px 0px;
+    }
+
+    #mobile_nav_list .nav-item {
+        list-style: none;
+        text-align: center;
+    } 
+
+    .footer-container {
+        height: auto;;
+        padding-bottom: 10px;
+        margin-bottom: -70px;
+    }
+
+    .footer-menu-principal {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-logo {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .footer-logo p {
+        width: 400px;
+        text-align: center;
+        margin-left: 10px;
+        font-size: 0.875rem;
+    }
+
+    .footer-menu-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .footer-menu-container p {
+        font-size: 0.875rem;
+    }
+
+    .copyright { 
+        text-align: center;
+        font-size: 16px;
+        height: 71px;
+    }
+}
+
+@media screen and (max-width: 430px) {
+
+    .political-title {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        margin-left: -30px;
+        margin-right: 0;
+        padding: 10px;
+    }
+
+    .whats {
+        width: 40px;
+     }
+
+    .footer-container {
+        height: auto;;
+        padding-bottom: 10px;
+        margin-bottom: -70px;
+    }
+
+    .footer-menu-principal {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-logo {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .footer-logo p {
+        width: 400px;
+        text-align: center;
+        margin-left: 10px;
+        font-size: 0.875rem;
+    }
+
+    .footer-menu-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .footer-menu-container p {
+        font-size: 0.875rem;
+    }
+
+    .copyright { 
+        text-align: center;
+        font-size: 14px;
+        height: 91px;
+    }
+}
+
+@media screen and  (max-width: 414px) {
+   
+ .nav-logo {
+        width: 150px;
+    }
+
+    .political-title {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 10px;
+    }
+
+    .political-title h2 {
+        font-size: 28px;
+        width: 300px;
+    }
+
+    .political-title p {
+        font-size: 14px;
+        width: 300px;
+    }
+
+    .btn-political {
+        width: 250px;
+    }
+
+
+    .footer-logo p {
+        width: 300px;
+        text-align: center;
+        margin-left: 10px;
+        font-size: 0.875rem;
+    }
+    
+}
+
